@@ -1,0 +1,3 @@
+- [x] Fix multiple 'result' declarations by renaming in Task 5 and 6
+- [x] Define 'personName' in Task 3
+- [x] Remove console.log for 'nonExistentVariable' in Task 4
